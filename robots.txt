@@ -1,0 +1,5 @@
+# Only app-ads.txt is meant for crawlers (AdMob reads it). Keep everything else on this host,
+# including the project sites under /<repo>/, out of search engines.
+User-agent: *
+Allow: /app-ads.txt
+Disallow: /

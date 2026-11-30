@@ -9,3 +9,10 @@ domain root:
 
 The developer website in Google Play Console and App Store Connect points to
 https://ken-mro.github.io/.
+
+## DailyTodo
+
+- `dailytodo/` — support page (App Store support URL).
+- `dailytodo/privacy/`, `dailytodo/terms/` — the in-app Privacy Policy and Terms of Use
+  (English and Japanese), generated from the app repository's `Resources/Raw/legal/*.md`.
+  Keep them in sync when those change.
